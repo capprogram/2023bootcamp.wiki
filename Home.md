@@ -45,7 +45,7 @@ This is a complicated topic (!) and we'll take it one step at a time.
 * Next complete this [Tutorial on Bayesian Parameter Estimation](https://github.com/capprogram/2023bootcamp/blob/master/fitting-bayesian/README.md), which serves as a counterpoint to the frequentist tutorial above
 * Finally, complete this [Frequentist & Bayesian Model Selection Tutorial](https://github.com/capprogram/2023bootcamp/blob/master/modelselection/README.md) to go through an example of how to decide between two different models (in this case, first and second order polynomials) in the frequentist and Bayesian paradigms
 
-* If you just want to do quick and dirty line fitting using frequentist methods, okay, but please be aware of these issues for [Realistic Line Fitting in the Frequentist Paradigm](https://github.com/capprogram/2023bootcamp/blob/master/realistic-fitting/README.md)
+* If you just want to do quick and dirty line fitting using frequentist methods, okay, but please be aware of these issues for [Realistic Line Fitting in the Frequentist Paradigm](https://github.com/capprogram/2023bootcamp/blob/master/realistic-frequentist-fitting/README.md)
 
 ### Bootstrapping    
 * Complete this [Tutorial on Bootstrapping](https://github.com/capprogram/2023bootcamp/blob/master/bootstrapping/README.md)
